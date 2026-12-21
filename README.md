@@ -1,3 +1,17 @@
+## English overview
+
+Candidate Dashboard is an HR module for exploring candidates. It includes search, filtering and sorting, detailed profiles with evaluation criteria and interview questions, optimistic status updates, and virtualized rendering of large lists.
+
+**Stack:** React 19, TypeScript, Vite, Redux Toolkit, React Router, Tailwind CSS, Vitest, React Testing Library, react-window.
+
+**Demo:** https://hr-specialist.vercel.app
+
+**Run locally:** `npm install`, then `npm run dev`. Other scripts: `npm run test`, `npm run build`, `npm run lint`.
+
+The detailed documentation below is in Russian.
+
+---
+
 # Candidate Dashboard — CV-Scan
 
 Модуль для HR-специалиста: список кандидатов с фильтрацией/поиском/сортировкой, детальная карточка с критериями оценки и вопросами для интервью, управление статусом обработки резюме с optimistic update, и оптимизация рендера большого списка через виртуализацию.
